@@ -1,8 +1,8 @@
 # Hospital-Management-System
 
-# Reg No:
-# Name:
-# Date:
+# Reg No:212225040173
+# Name:KARTHEESHWAR D J
+# Date:24/11/26
 
 
 # AIM:
@@ -103,7 +103,7 @@ Demonstrate the logic of an algorithm.
 Describe the steps performed in a UML use case.
 
 
-<img width="1228" height="1138" alt="645040000-013d879b-7eda-42e6-955e-293af81fe8c5" src="https://github.com/user-attachments/assets/d5670044-1ad7-45e1-9ec1-f80f09da6302" />
+
 <img width="1028" height="650" alt="image" src="https://github.com/user-attachments/assets/410fc947-f3f8-4a09-9dd5-f6ac4676d3fb" />
 
 
@@ -124,8 +124,7 @@ Represent the details of UML use cases.
 Model the logic of a sophisticated procedure, function, or operation. See how objects and components interact with each other to complete a process.
 
 Plan and understand the detailed functionality of an existing or future scenario.
-
-<img width="1028" height="650" alt="image" src="https://github.com/user-attachments/assets/410fc947-f3f8-4a09-9dd5-f6ac4676d3fb" />
+<img width="1228" height="1138" alt="645040000-013d879b-7eda-42e6-955e-293af81fe8c5" src="https://github.com/user-attachments/assets/d5670044-1ad7-45e1-9ec1-f80f09da6302" />
 
 
 
