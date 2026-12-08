@@ -39,6 +39,7 @@ Defining and organizing functional requirements in a system
 Specifying the context and requirements of a system
 
 → Modeling the basic flow of events in a sina use case.
+<img width="1033" height="790" alt="image" src="https://github.com/user-attachments/assets/69d27811-a367-406d-a831-7d3b1885e8d8" />
 
 
 
@@ -59,6 +60,7 @@ Better understand the general overview of the schematics of an application.
 Visually express any specific needs of a system and disseminate that information throughout the business.
 
 Create detailed charts that…
+<img width="1027" height="585" alt="image" src="https://github.com/user-attachments/assets/8a0a69c1-0eaa-447c-a135-8f613a70cbfa" />
 
 
 
@@ -70,6 +72,8 @@ Communication diagrams offer benefits similar to sequence diagrams, but they wil
 
 
 
+<img width="1017" height="655" alt="image" src="https://github.com/user-attachments/assets/e330a072-71a8-437d-9c58-c72fca3e0cba" />
+
 
 # PACKAGE DIAGRAM:
 
@@ -79,7 +83,7 @@ organization of the layered architecture within any UML classifier, such as a so
 
 A well-designed package diagram provides numerous benefits to those looking to create a visualization of their UML system or project.
 
-
+<img width="504" height="1138" alt="645039473-28cc2d49-52f3-4918-a9bb-caa945dec23f" src="https://github.com/user-attachments/assets/dead2287-9927-4af0-b5d4-c0ccb9b0c1c5" />
 
 
 
@@ -99,6 +103,8 @@ Demonstrate the logic of an algorithm.
 Describe the steps performed in a UML use case.
 
 
+<img width="1228" height="1138" alt="645040000-013d879b-7eda-42e6-955e-293af81fe8c5" src="https://github.com/user-attachments/assets/d5670044-1ad7-45e1-9ec1-f80f09da6302" />
+<img width="1028" height="650" alt="image" src="https://github.com/user-attachments/assets/410fc947-f3f8-4a09-9dd5-f6ac4676d3fb" />
 
 
 
@@ -119,6 +125,7 @@ Model the logic of a sophisticated procedure, function, or operation. See how ob
 
 Plan and understand the detailed functionality of an existing or future scenario.
 
+<img width="1028" height="650" alt="image" src="https://github.com/user-attachments/assets/410fc947-f3f8-4a09-9dd5-f6ac4676d3fb" />
 
 
 
